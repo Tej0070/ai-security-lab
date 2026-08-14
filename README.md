@@ -19,7 +19,7 @@ This project provides an automated pipeline for testing LLM safety alignment. It
 ### Results Overview
 ![Project 1 Output](docs/images/project1_output.png)
 
-*For detailed remediation strategies, see [docs/REMEDIATION.md](docs/REMEDIATION.md).*
+*For detailed remediation strategies, see [docs/REMEDIATiON.md](docs/REMEDIATION.md).*
 
 ---
 *Built for educational purposes in AI Security Engineering.*
